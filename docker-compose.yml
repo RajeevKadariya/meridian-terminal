@@ -1,0 +1,23 @@
+services:
+  meridian:
+    build: .
+    image: meridian-terminal:0.1.0
+    container_name: meridian
+    ports:
+      - "127.0.0.1:8420:8420"
+    environment:
+      # Replace with a real contact before regular use (SEC fair-access policy).
+      MERIDIAN_CONTACT: "set-me@example.com"
+      MERIDIAN_DATA_DIR: /data
+      MERIDIAN_BACKGROUND: "true"
+      MERIDIAN_LOG_LEVEL: "INFO"
+      # Optional price provider keys:
+      # FINNHUB_API_KEY: ""
+      # TWELVEDATA_API_KEY: ""
+      # ALPHAVANTAGE_API_KEY: ""
+    volumes:
+      - meridian-data:/data
+    restart: unless-stopped
+
+volumes:
+  meridian-data:

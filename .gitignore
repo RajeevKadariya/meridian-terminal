@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Environment / local state
+.venv/
+.env
+*.db
+*.db-wal
+*.db-shm
+data/
+
+# Editors / OS
+.DS_Store
+*.swp
+*.swo
+*.kate-swp
+.idea/
+.vscode/
+
+# Test / tooling
+.mypy_cache/
+.ruff_cache/
+node_modules/
+*.log
+*.env/
